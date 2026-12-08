@@ -1,0 +1,42 @@
+body{
+  margin-top: 100px;
+  margin-left: 50px;
+  background-color: rgb(28, 30, 40);
+  color:white
+}
+
+#generate{
+  color:white;
+  margin-bottom:0;
+}
+#random{
+  margin-top: 0;
+  color:rgba(9, 208, 122, 0.851)
+}
+p{
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+button{
+  background-color: rgba(9, 208, 122, 0.851);
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius: 5px;
+  cursor:pointer
+  ;
+}
+#new-password{
+  display:flex;
+  justify-content:space-between;
+  margin-top: 50px;
+  width:400px
+}
+#password1,#password2{
+  height:20px;
+  width:160px;
+  margin-left: 0;
+  color:rgba(9, 208, 122, 0.851);
+  
+  background-color: rgb(61, 65, 85);
+}
